@@ -1,0 +1,42 @@
+[
+  {
+    "id": "technovation",
+    "name": "Technovation Challenge",
+    "organization": "Technovation",
+    "category": "Build & compete",
+    "description": "A learning and challenge program that supports young people as they build technology solutions to real problems.",
+    "usefulFor": "Students who want to work on a team project and learn about technology entrepreneurship.",
+    "eligibilityNote": "Age groups, team rules, locations and registration windows can vary by season. Check the official program page.",
+    "url": "https://www.technovation.org/"
+  },
+  {
+    "id": "girls-who-code",
+    "name": "Girls Who Code Programs",
+    "organization": "Girls Who Code",
+    "category": "STEM community",
+    "description": "Programs including Clubs for students and separate college and early-career support.",
+    "usefulFor": "Girls and young women looking for coding practice, peers and career exploration.",
+    "eligibilityNote": "Program age ranges and local availability differ; review the current program details.",
+    "url": "https://girlswhocode.com/programs"
+  },
+  {
+    "id": "ncwit-aspirations",
+    "name": "Aspirations in Computing",
+    "organization": "National Center for Women & Information Technology",
+    "category": "Awards & community",
+    "description": "Recognition and community connections for people interested in computing.",
+    "usefulFor": "High-school and college students, plus early-career people exploring computing.",
+    "eligibilityNote": "Awards, participation and regional eligibility vary. Use the official site for current details.",
+    "url": "https://www.aspirations.org/"
+  },
+  {
+    "id": "first-robotics",
+    "name": "FIRST Robotics Competition",
+    "organization": "FIRST",
+    "category": "Robotics teams",
+    "description": "A team-based robotics program where students design, build and test robots for a yearly challenge.",
+    "usefulFor": "Students interested in engineering, programming, design and working on a team.",
+    "eligibilityNote": "FIRST lists the program for grades 9–12 and ages 14–18. Team locations, costs and season details vary.",
+    "url": "https://www.firstinspires.org/programs/frc/"
+  }
+]

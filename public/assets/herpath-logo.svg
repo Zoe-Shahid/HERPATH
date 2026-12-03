@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 46 46" role="img" aria-labelledby="title">
+  <title id="title">HERPATH pathway mark</title>
+  <rect x="1" y="1" width="44" height="44" rx="13" fill="#5966a5"/>
+  <path d="M10 31c5 0 4-13 11-13s6 10 12 10 4-9 7-9" fill="none" stroke="#f7f6f1" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="10" cy="31" r="2.5" fill="#dce8dd"/>
+  <circle cx="21" cy="18" r="2.5" fill="#cb8068"/>
+  <circle cx="33" cy="28" r="2.5" fill="#dce8dd"/>
+  <circle cx="40" cy="19" r="2.5" fill="#f7f6f1"/>
+</svg>

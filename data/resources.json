@@ -1,0 +1,152 @@
+[
+  {
+    "id": "freecodecamp",
+    "title": "Learn to Code",
+    "provider": "freeCodeCamp",
+    "description": "Practice web development and programming through structured interactive lessons.",
+    "pathways": ["software-engineering"],
+    "difficulty": "Beginner",
+    "format": "Interactive lessons",
+    "url": "https://www.freecodecamp.org/learn"
+  },
+  {
+    "id": "mdn",
+    "title": "Learn Web Development",
+    "provider": "MDN Web Docs",
+    "description": "A detailed learning path for the HTML, CSS and JavaScript foundations of the web.",
+    "pathways": ["software-engineering"],
+    "difficulty": "Beginner",
+    "format": "Guides and references",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+  },
+  {
+    "id": "github-skills",
+    "title": "GitHub Skills",
+    "provider": "GitHub",
+    "description": "Short, guided exercises for learning version-control and collaboration workflows.",
+    "pathways": ["software-engineering", "cloud-devops"],
+    "difficulty": "Beginner",
+    "format": "Guided exercises",
+    "url": "https://skills.github.com/"
+  },
+  {
+    "id": "python-tutorial",
+    "title": "The Python Tutorial",
+    "provider": "Python Software Foundation",
+    "description": "The official language tutorial. It expects some programming familiarity, so pair it with an introductory coding course if you are new to coding.",
+    "pathways": ["ai-machine-learning"],
+    "difficulty": "Beginner to intermediate",
+    "format": "Documentation",
+    "url": "https://docs.python.org/3/tutorial/"
+  },
+  {
+    "id": "google-mlcc",
+    "title": "Machine Learning Crash Course",
+    "provider": "Google for Developers",
+    "description": "An introduction to machine-learning concepts with visual explanations and hands-on exercises.",
+    "pathways": ["ai-machine-learning"],
+    "difficulty": "Beginner to intermediate",
+    "format": "Course and exercises",
+    "url": "https://developers.google.com/machine-learning/crash-course"
+  },
+  {
+    "id": "kaggle-learn",
+    "title": "Kaggle Learn",
+    "provider": "Kaggle",
+    "description": "Short tutorials for Python, data handling and machine-learning topics.",
+    "pathways": ["ai-machine-learning"],
+    "difficulty": "Beginner",
+    "format": "Interactive tutorials",
+    "url": "https://www.kaggle.com/learn"
+  },
+  {
+    "id": "cisco-skills",
+    "title": "Skills for All",
+    "provider": "Cisco",
+    "description": "Explore networking, cybersecurity and digital-skills learning from Cisco.",
+    "pathways": ["cybersecurity"],
+    "difficulty": "Beginner",
+    "format": "Courses and learning paths",
+    "url": "https://skillsforall.com/"
+  },
+  {
+    "id": "cylab-academy",
+    "title": "CyLab Security Academy",
+    "provider": "Carnegie Mellon University",
+    "description": "Cybersecurity learning and practice from the team behind picoCTF; use only its guided exercise environments.",
+    "pathways": ["cybersecurity"],
+    "difficulty": "Beginner to intermediate",
+    "format": "Learning platform and exercises",
+    "url": "https://cylabacademy.org/"
+  },
+  {
+    "id": "owasp-top-ten",
+    "title": "OWASP Top 10",
+    "provider": "OWASP Foundation",
+    "description": "A current awareness document introducing common web application security risk categories.",
+    "pathways": ["cybersecurity"],
+    "difficulty": "Intermediate",
+    "format": "Reference",
+    "url": "https://owasp.org/www-project-top-ten/"
+  },
+  {
+    "id": "aws-skill-builder",
+    "title": "AWS Skill Builder",
+    "provider": "Amazon Web Services",
+    "description": "Browse digital training and learning plans about AWS cloud services.",
+    "pathways": ["cloud-devops"],
+    "difficulty": "Beginner to intermediate",
+    "format": "Courses and learning plans",
+    "url": "https://skillbuilder.aws/"
+  },
+  {
+    "id": "google-skills",
+    "title": "Google Skills",
+    "provider": "Google",
+    "description": "Explore Google's learning catalog for cloud, AI and developer topics.",
+    "pathways": ["cloud-devops"],
+    "difficulty": "Beginner to intermediate",
+    "format": "Courses and labs",
+    "url": "https://www.skills.google/"
+  },
+  {
+    "id": "microsoft-learn",
+    "title": "Microsoft Learn",
+    "provider": "Microsoft",
+    "description": "Self-directed training modules and learning paths across cloud and developer subjects.",
+    "pathways": ["cloud-devops"],
+    "difficulty": "Beginner to intermediate",
+    "format": "Learning paths and modules",
+    "url": "https://learn.microsoft.com/en-us/training/"
+  },
+  {
+    "id": "arduino-docs",
+    "title": "Arduino Documentation",
+    "provider": "Arduino",
+    "description": "Official getting-started, programming and hardware documentation for the Arduino ecosystem.",
+    "pathways": ["robotics-embedded-systems"],
+    "difficulty": "Beginner to intermediate",
+    "format": "Documentation and tutorials",
+    "url": "https://docs.arduino.cc/"
+  },
+  {
+    "id": "tinkercad-circuits",
+    "title": "Tinkercad Circuits",
+    "provider": "Autodesk",
+    "description": "Explore and simulate basic electronics and Arduino circuits in a browser-based workspace.",
+    "pathways": ["robotics-embedded-systems"],
+    "difficulty": "Beginner",
+    "format": "Circuit simulator",
+    "url": "https://www.tinkercad.com/circuits"
+  },
+  {
+    "id": "wokwi",
+    "title": "Wokwi Simulator",
+    "provider": "Wokwi",
+    "description": "Experiment with simulated microcontroller projects in a browser before considering physical hardware.",
+    "pathways": ["robotics-embedded-systems"],
+    "difficulty": "Beginner to intermediate",
+    "format": "Online simulator",
+    "url": "https://wokwi.com/"
+  }
+]

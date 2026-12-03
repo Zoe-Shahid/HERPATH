@@ -1,0 +1,397 @@
+[
+  {
+    "slug": "software-engineering",
+    "title": "Software Engineering",
+    "shortTitle": "Software",
+    "eyebrow": "01 / BUILD",
+    "tone": "indigo",
+    "description": "Learn how applications and websites are planned, built, tested and maintained.",
+    "whatYouDo": "Software engineers turn a need into a working digital tool. They break a problem into smaller steps, write code, test what happens and improve the experience with a team.",
+    "skills": ["Programming fundamentals", "HTML & CSS", "JavaScript", "Problem-solving", "Git & GitHub"],
+    "prerequisites": "Curiosity and patience are enough to begin. You can learn the math and tools as you need them.",
+    "roles": ["Frontend Developer", "Backend Developer", "Full-stack Developer", "Software Engineer"],
+    "exampleProject": "Build a small task planner that lets someone add, complete and remove tasks.",
+    "difficulty": "Beginner friendly; confidence grows through regular practice and small projects.",
+    "firstStep": "Make a one-page profile with HTML, then add one useful interaction with JavaScript.",
+    "matching": {
+      "interests": ["building-apps"],
+      "workStyles": ["designing-building", "logical-problems"],
+      "goals": ["explore-careers", "learn-programming", "build-project", "develop-portfolio", "internship-prep"]
+    },
+    "resources": ["freecodecamp", "mdn", "github-skills"],
+    "roadmap": [
+      {
+        "week": 1,
+        "title": "Give a page its structure",
+        "objective": "Understand how a browser reads a web page and build a clear HTML foundation.",
+        "skills": ["HTML structure", "Semantic elements", "Accessible content"],
+        "estimatedHours": "2–3 hours",
+        "tasks": [
+          {"id": "software-w1-a", "text": "Explore the main parts of an HTML document.", "foundation": true},
+          {"id": "software-w1-b", "text": "Build a simple page with headings, paragraphs, lists and links.", "foundation": false},
+          {"id": "software-w1-c", "text": "Add a thoughtful layout with basic CSS.", "foundation": false, "stretch": true}
+        ],
+        "resources": ["mdn"],
+        "deliverable": "A readable, single-page introduction with working links."
+      },
+      {
+        "week": 2,
+        "title": "Add interaction",
+        "objective": "Use JavaScript to respond to a person's actions.",
+        "skills": ["Variables", "Functions", "Conditions", "DOM events"],
+        "estimatedHours": "2–4 hours",
+        "tasks": [
+          {"id": "software-w2-a", "text": "Practice variables, functions and simple conditions.", "foundation": true},
+          {"id": "software-w2-b", "text": "Connect a button to an event handler and update page text.", "foundation": false},
+          {"id": "software-w2-c", "text": "Add a second interaction and test an empty or unusual input.", "foundation": false, "stretch": true}
+        ],
+        "resources": ["freecodecamp", "mdn"],
+        "deliverable": "A page with two useful, keyboard-accessible interactions."
+      },
+      {
+        "week": 3,
+        "title": "Shape a small application",
+        "objective": "Combine layout, user input and simple application state.",
+        "skills": ["DOM updates", "Arrays", "Input handling", "Debugging"],
+        "estimatedHours": "3–5 hours",
+        "tasks": [
+          {"id": "software-w3-a", "text": "Sketch a task planner or study tracker before coding.", "foundation": false},
+          {"id": "software-w3-b", "text": "Add, complete and remove items with clear feedback.", "foundation": false},
+          {"id": "software-w3-c", "text": "Save the list in localStorage and test a page refresh.", "foundation": false, "stretch": true}
+        ],
+        "resources": ["freecodecamp", "mdn"],
+        "deliverable": "A small planner that handles both an empty list and completed tasks."
+      },
+      {
+        "week": 4,
+        "title": "Finish and share your work",
+        "objective": "Practice version control, testing and explaining a project.",
+        "skills": ["Git basics", "Project notes", "Manual testing", "Deployment concepts"],
+        "estimatedHours": "2–4 hours",
+        "tasks": [
+          {"id": "software-w4-a", "text": "Check the planner on a narrow screen and with a keyboard.", "foundation": false},
+          {"id": "software-w4-b", "text": "Write a README describing the purpose and how to use it.", "foundation": false},
+          {"id": "software-w4-c", "text": "Try a GitHub Skills introduction and choose a deployment option.", "foundation": false, "stretch": true}
+        ],
+        "resources": ["github-skills", "mdn"],
+        "deliverable": "A documented project you can explain and keep improving."
+      }
+    ]
+  },
+  {
+    "slug": "ai-machine-learning",
+    "title": "Artificial Intelligence & Machine Learning",
+    "shortTitle": "AI & ML",
+    "eyebrow": "02 / FIND PATTERNS",
+    "tone": "sage",
+    "description": "Explore how programs use data and algorithms to find patterns and make predictions.",
+    "whatYouDo": "AI and machine learning practitioners prepare data, choose a method, train or configure a model, test its behaviour and explain where it may fail. Using an AI service is different from training and evaluating a model.",
+    "skills": ["Python", "Data handling", "Basic statistics", "Machine learning concepts", "Model evaluation"],
+    "prerequisites": "You can start with curiosity about patterns. Basic programming and arithmetic become useful as you build.",
+    "roles": ["Machine Learning Engineer", "AI Developer", "Applied AI Engineer", "Research Assistant"],
+    "exampleProject": "Use a small public dataset to train a simple classifier, compare results and explain its limits.",
+    "difficulty": "A steady learning curve: programming and data foundations come before model tuning.",
+    "firstStep": "Explore a small table of data and describe one question you would like it to help answer.",
+    "matching": {
+      "interests": ["artificial-intelligence"],
+      "workStyles": ["finding-patterns", "logical-problems"],
+      "goals": ["explore-careers", "learn-programming", "build-project", "develop-portfolio"]
+    },
+    "resources": ["python-tutorial", "google-mlcc", "kaggle-learn"],
+    "roadmap": [
+      {
+        "week": 1,
+        "title": "Get comfortable with data",
+        "objective": "Learn the vocabulary of datasets and the Python ideas used to inspect them.",
+        "skills": ["Python basics", "Lists and dictionaries", "Rows and columns"],
+        "estimatedHours": "2–4 hours",
+        "tasks": [
+          {"id": "ai-w1-a", "text": "Review variables, lists and functions in Python.", "foundation": true},
+          {"id": "ai-w1-b", "text": "Choose a small public dataset and describe its columns.", "foundation": false},
+          {"id": "ai-w1-c", "text": "Write three questions the data might answer and one it cannot.", "foundation": false, "stretch": true}
+        ],
+        "resources": ["python-tutorial", "kaggle-learn"],
+        "deliverable": "A short data note explaining the dataset and a question."
+      },
+      {
+        "week": 2,
+        "title": "Understand how a model learns",
+        "objective": "Distinguish examples, features, labels, training and evaluation.",
+        "skills": ["Features and labels", "Training data", "Test data", "Baselines"],
+        "estimatedHours": "2–4 hours",
+        "tasks": [
+          {"id": "ai-w2-a", "text": "Learn what a feature and a label mean in a classification problem.", "foundation": true},
+          {"id": "ai-w2-b", "text": "Draw how data is split for training and evaluation.", "foundation": false},
+          {"id": "ai-w2-c", "text": "Compare a model's idea with a simple majority-class baseline.", "foundation": false, "stretch": true}
+        ],
+        "resources": ["google-mlcc", "kaggle-learn"],
+        "deliverable": "A diagram of a small supervised-learning experiment."
+      },
+      {
+        "week": 3,
+        "title": "Run a small classification experiment",
+        "objective": "Follow a guided example and record what changes when a model is tested.",
+        "skills": ["Classification", "Model training", "Predictions", "Reproducibility"],
+        "estimatedHours": "3–5 hours",
+        "tasks": [
+          {"id": "ai-w3-a", "text": "Choose a beginner tutorial with a clearly described dataset.", "foundation": false},
+          {"id": "ai-w3-b", "text": "Follow the tutorial and record the model, inputs and output.", "foundation": false},
+          {"id": "ai-w3-c", "text": "Change one setting or input and compare the result.", "foundation": false, "stretch": true}
+        ],
+        "resources": ["google-mlcc", "kaggle-learn"],
+        "deliverable": "A repeatable experiment with a short note about its inputs."
+      },
+      {
+        "week": 4,
+        "title": "Evaluate and explain",
+        "objective": "Describe model performance, limitations and responsible next steps.",
+        "skills": ["Evaluation", "Error analysis", "Data limitations", "Clear communication"],
+        "estimatedHours": "2–4 hours",
+        "tasks": [
+          {"id": "ai-w4-a", "text": "Record correct and incorrect predictions from your example.", "foundation": false},
+          {"id": "ai-w4-b", "text": "Explain who or what may be missing from the dataset.", "foundation": false},
+          {"id": "ai-w4-c", "text": "Write a short project note that separates evidence from guesses.", "foundation": false, "stretch": true}
+        ],
+        "resources": ["google-mlcc", "kaggle-learn"],
+        "deliverable": "A small, explained model experiment with an honest limitations section."
+      }
+    ]
+  },
+  {
+    "slug": "cybersecurity",
+    "title": "Cybersecurity",
+    "shortTitle": "Cybersecurity",
+    "eyebrow": "03 / PROTECT",
+    "tone": "clay",
+    "description": "Learn how digital systems can be designed, used and maintained more safely.",
+    "whatYouDo": "Security teams look for ways systems can fail, reduce risk and help people recover. They work with networks, devices, software and policies. Ethical practice means testing only systems you own or have permission to use.",
+    "skills": ["Networking basics", "Operating systems", "Security concepts", "Risk awareness", "Clear documentation"],
+    "prerequisites": "No security background is required. Begin with digital-safety concepts and controlled practice environments.",
+    "roles": ["Security Analyst", "Security Engineer", "SOC Analyst", "Application Security Engineer"],
+    "exampleProject": "Create an interactive security-awareness guide using fictional scenarios and practical account-safety steps.",
+    "difficulty": "Broad and detail-oriented; systems knowledge builds gradually through safe exercises.",
+    "firstStep": "Pick a fictional app and list the information it handles and the people who need access.",
+    "matching": {
+      "interests": ["digital-security"],
+      "workStyles": ["logical-problems", "experimenting-testing"],
+      "goals": ["explore-careers", "build-project", "develop-portfolio", "internship-prep"]
+    },
+    "resources": ["cisco-skills", "cylab-academy", "owasp-top-ten"],
+    "roadmap": [
+      {
+        "week": 1,
+        "title": "Map the system",
+        "objective": "Understand basic security goals and the systems that need protection.",
+        "skills": ["Confidentiality", "Integrity", "Availability", "Threat awareness"],
+        "estimatedHours": "2–3 hours",
+        "tasks": [
+          {"id": "cyber-w1-a", "text": "Learn the difference between confidentiality, integrity and availability.", "foundation": true},
+          {"id": "cyber-w1-b", "text": "Draw the data flow for a fictional school-club app.", "foundation": false},
+          {"id": "cyber-w1-c", "text": "List likely risks and a reasonable protective step for each.", "foundation": false, "stretch": true}
+        ],
+        "resources": ["cisco-skills"],
+        "deliverable": "A one-page risk map for a fictional app."
+      },
+      {
+        "week": 2,
+        "title": "Learn how systems connect",
+        "objective": "Explore the roles of devices, networks, accounts and permissions.",
+        "skills": ["Network concepts", "Authentication", "Permissions", "Safe account habits"],
+        "estimatedHours": "2–4 hours",
+        "tasks": [
+          {"id": "cyber-w2-a", "text": "Trace how a browser request reaches a web server at a high level.", "foundation": true},
+          {"id": "cyber-w2-b", "text": "Review a fictional account's sign-in and recovery flow.", "foundation": false},
+          {"id": "cyber-w2-c", "text": "Write a checklist for safer accounts without collecting real passwords.", "foundation": false, "stretch": true}
+        ],
+        "resources": ["cisco-skills", "cylab-academy"],
+        "deliverable": "A short guide to safer sign-in and recovery choices."
+      },
+      {
+        "week": 3,
+        "title": "Review common web risks",
+        "objective": "Recognize common categories of application risk and defensive habits.",
+        "skills": ["Secure design", "Input handling", "Access control", "Risk communication"],
+        "estimatedHours": "2–4 hours",
+        "tasks": [
+          {"id": "cyber-w3-a", "text": "Read an overview of common web application risks.", "foundation": true},
+          {"id": "cyber-w3-b", "text": "Match fictional app features to possible defensive checks.", "foundation": false},
+          {"id": "cyber-w3-c", "text": "Make a safe review checklist for a project you own.", "foundation": false, "stretch": true}
+        ],
+        "resources": ["owasp-top-ten", "cisco-skills"],
+        "deliverable": "A plain-language security checklist for a sample app."
+      },
+      {
+        "week": 4,
+        "title": "Practice in a safe environment",
+        "objective": "Use guided learning activities and communicate what you learned.",
+        "skills": ["Controlled practice", "Observation", "Ethics", "Documentation"],
+        "estimatedHours": "2–4 hours",
+        "tasks": [
+          {"id": "cyber-w4-a", "text": "Choose a beginner exercise from an official learning platform.", "foundation": false},
+          {"id": "cyber-w4-b", "text": "Work only inside the platform's authorized exercise environment.", "foundation": false},
+          {"id": "cyber-w4-c", "text": "Write down the concept, the safe boundary and one defensive lesson.", "foundation": false, "stretch": true}
+        ],
+        "resources": ["cylab-academy", "cisco-skills"],
+        "deliverable": "A short reflection on one controlled security exercise."
+      }
+    ]
+  },
+  {
+    "slug": "cloud-devops",
+    "title": "Cloud Computing & DevOps",
+    "shortTitle": "Cloud & DevOps",
+    "eyebrow": "04 / CONNECT",
+    "tone": "blue",
+    "description": "See how software is hosted, connected, monitored and improved with cloud systems.",
+    "whatYouDo": "Cloud and DevOps teams help applications run reliably. They automate repeatable tasks, connect services, monitor health and plan for failures so other people can use software.",
+    "skills": ["Linux concepts", "Networking", "Git", "Cloud fundamentals", "Automation", "Monitoring"],
+    "prerequisites": "A basic sense of how websites work is useful. You can learn cloud terms without creating a paid account.",
+    "roles": ["Cloud Engineer", "DevOps Engineer", "Site Reliability Engineer", "Cloud Support Engineer"],
+    "exampleProject": "Map how a small web app could be hosted, updated and monitored, then document the design.",
+    "difficulty": "Systems-focused; the ideas connect more easily once you have seen a small app work.",
+    "firstStep": "Sketch the path from a person's browser to an application and its stored data.",
+    "matching": {
+      "interests": ["cloud-systems"],
+      "workStyles": ["configuring-systems", "logical-problems"],
+      "goals": ["explore-careers", "build-project", "develop-portfolio", "internship-prep"]
+    },
+    "resources": ["aws-skill-builder", "google-skills", "microsoft-learn"],
+    "roadmap": [
+      {
+        "week": 1,
+        "title": "Trace a web request",
+        "objective": "Understand the main parts involved when someone opens an application.",
+        "skills": ["Clients and servers", "DNS concepts", "Networks", "Data flow"],
+        "estimatedHours": "2–3 hours",
+        "tasks": [
+          {"id": "cloud-w1-a", "text": "Identify browser, server, network and storage in a simple app.", "foundation": true},
+          {"id": "cloud-w1-b", "text": "Draw a request and response path with labeled steps.", "foundation": false},
+          {"id": "cloud-w1-c", "text": "Add what might fail at each step and how to notice it.", "foundation": false, "stretch": true}
+        ],
+        "resources": ["microsoft-learn", "google-skills"],
+        "deliverable": "A labeled diagram of a web app's request path."
+      },
+      {
+        "week": 2,
+        "title": "Practice repeatable workflows",
+        "objective": "Learn why teams track changes and automate predictable setup work.",
+        "skills": ["Version control", "Linux vocabulary", "Configuration", "Automation"],
+        "estimatedHours": "2–4 hours",
+        "tasks": [
+          {"id": "cloud-w2-a", "text": "Learn how a repository records changes to an application.", "foundation": true},
+          {"id": "cloud-w2-b", "text": "List steps a team repeats when reviewing a small code change.", "foundation": false},
+          {"id": "cloud-w2-c", "text": "Turn the steps into a simple deployment checklist.", "foundation": false, "stretch": true}
+        ],
+        "resources": ["github-skills", "aws-skill-builder"],
+        "deliverable": "A repeatable checklist for preparing a small release."
+      },
+      {
+        "week": 3,
+        "title": "Design a deployment",
+        "objective": "Compare hosting building blocks without needing to purchase a cloud service.",
+        "skills": ["Hosting concepts", "Environment settings", "Architecture", "Cost awareness"],
+        "estimatedHours": "3–5 hours",
+        "tasks": [
+          {"id": "cloud-w3-a", "text": "Choose a small app and list what it needs to run.", "foundation": false},
+          {"id": "cloud-w3-b", "text": "Map the app, hosting service, configuration and data flow.", "foundation": false},
+          {"id": "cloud-w3-c", "text": "Note which steps may require an account or have a cost.", "foundation": false, "stretch": true}
+        ],
+        "resources": ["aws-skill-builder", "google-skills", "microsoft-learn"],
+        "deliverable": "A deployment diagram with assumptions and cost questions."
+      },
+      {
+        "week": 4,
+        "title": "Plan for reliability",
+        "objective": "Connect monitoring, access control and recovery to a useful service.",
+        "skills": ["Health checks", "Logs", "Least privilege", "Backups"],
+        "estimatedHours": "2–4 hours",
+        "tasks": [
+          {"id": "cloud-w4-a", "text": "Choose two signs that would show whether the app is healthy.", "foundation": false},
+          {"id": "cloud-w4-b", "text": "Decide who needs access and which permissions they need.", "foundation": false},
+          {"id": "cloud-w4-c", "text": "Write a simple recovery plan for a failed release.", "foundation": false, "stretch": true}
+        ],
+        "resources": ["aws-skill-builder", "microsoft-learn"],
+        "deliverable": "A short operations note for the app you mapped."
+      }
+    ]
+  },
+  {
+    "slug": "robotics-embedded-systems",
+    "title": "Robotics & Embedded Systems",
+    "shortTitle": "Robotics",
+    "eyebrow": "05 / MAKE IT MOVE",
+    "tone": "moss",
+    "description": "Connect code, electronics and sensors to make responsive physical systems.",
+    "whatYouDo": "Robotics and embedded teams build devices that sense and respond to the world. They combine software, electronics, careful testing and safety constraints.",
+    "skills": ["Programming logic", "Basic electronics", "Sensors", "Embedded code", "Simulation"],
+    "prerequisites": "No equipment is needed to explore the basics. Browser-based circuit simulators can help you practice first.",
+    "roles": ["Robotics Engineer", "Embedded Systems Engineer", "Automation Engineer", "Hardware/Software Integration Engineer"],
+    "exampleProject": "Simulate a simple sensor-driven indicator and document how it responds to different inputs.",
+    "difficulty": "Hands-on and iterative; careful testing matters as much as getting a circuit to run.",
+    "firstStep": "Open a circuit simulator and identify a power source, an input and an output.",
+    "matching": {
+      "interests": ["robotics"],
+      "workStyles": ["experimenting-testing", "designing-building"],
+      "goals": ["explore-careers", "learn-programming", "build-project", "develop-portfolio"]
+    },
+    "resources": ["arduino-docs", "tinkercad-circuits", "wokwi"],
+    "roadmap": [
+      {
+        "week": 1,
+        "title": "Meet the parts",
+        "objective": "Recognize inputs, outputs and simple circuit ideas using a simulator.",
+        "skills": ["Circuits", "Power and ground", "Inputs and outputs", "Simulation"],
+        "estimatedHours": "2–3 hours",
+        "tasks": [
+          {"id": "robotics-w1-a", "text": "Explore a browser-based circuit simulator and its safety notes.", "foundation": true},
+          {"id": "robotics-w1-b", "text": "Place a power source, a simple output and the required connections.", "foundation": false},
+          {"id": "robotics-w1-c", "text": "Label the parts and explain what each one does.", "foundation": false, "stretch": true}
+        ],
+        "resources": ["tinkercad-circuits", "wokwi"],
+        "deliverable": "A labeled simulated circuit and a plain-language explanation."
+      },
+      {
+        "week": 2,
+        "title": "Use code to control an output",
+        "objective": "Connect a small program to a simulated component.",
+        "skills": ["Sequence", "Conditions", "Digital output", "Testing"],
+        "estimatedHours": "2–4 hours",
+        "tasks": [
+          {"id": "robotics-w2-a", "text": "Review sequence, conditions and a repeated action.", "foundation": true},
+          {"id": "robotics-w2-b", "text": "Program a simulated light to change state on a timer.", "foundation": false},
+          {"id": "robotics-w2-c", "text": "Change one timing value and compare the behaviour.", "foundation": false, "stretch": true}
+        ],
+        "resources": ["arduino-docs", "wokwi"],
+        "deliverable": "A small simulation with an output controlled by code."
+      },
+      {
+        "week": 3,
+        "title": "Add an input",
+        "objective": "Observe how a sensor or button can change a system's response.",
+        "skills": ["Sensors", "Input values", "Conditions", "Debugging"],
+        "estimatedHours": "3–5 hours",
+        "tasks": [
+          {"id": "robotics-w3-a", "text": "Choose a simulator input such as a button or simple sensor.", "foundation": false},
+          {"id": "robotics-w3-b", "text": "Make an output respond to a change in that input.", "foundation": false},
+          {"id": "robotics-w3-c", "text": "Test several input values and write down what surprised you.", "foundation": false, "stretch": true}
+        ],
+        "resources": ["tinkercad-circuits", "wokwi"],
+        "deliverable": "A simulated input-output system with a short test note."
+      },
+      {
+        "week": 4,
+        "title": "Integrate and document",
+        "objective": "Turn a small idea into a tested, explainable prototype.",
+        "skills": ["System design", "Integration", "Safety thinking", "Documentation"],
+        "estimatedHours": "2–4 hours",
+        "tasks": [
+          {"id": "robotics-w4-a", "text": "Choose a simple useful behaviour for your simulated system.", "foundation": false},
+          {"id": "robotics-w4-b", "text": "Connect the input, logic and output and test normal cases.", "foundation": false},
+          {"id": "robotics-w4-c", "text": "Document the parts, limits and one safe improvement.", "foundation": false, "stretch": true}
+        ],
+        "resources": ["arduino-docs", "tinkercad-circuits"],
+        "deliverable": "A documented simulator project; physical hardware is optional."
+      }
+    ]
+  }
+]

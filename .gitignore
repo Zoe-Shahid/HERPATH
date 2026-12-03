@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+.npmrc
+!.npmrc.example
+
+# Logs and test output
+*.log
+npm-debug.log*
+pnpm-debug.log*
+coverage/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build output
+dist/
+*.tsbuildinfo
