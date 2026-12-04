@@ -191,3 +191,7 @@ Hosting plans and pricing change. Check the selected provider's current terms be
 - Add periodic link and opportunity reviews with maintainer notes.
 - Improve multilingual support and test with learners who use assistive technologies.
 - Add optional educator tools without collecting student personal data.
+
+  ## AI assistance
+
+HERPATH was built with AI coding assistance (OpenAI Codex and ChatGPT). I defined the concept, the pathway content and the scoring approach, reviewed the generated code, and tested the application.
